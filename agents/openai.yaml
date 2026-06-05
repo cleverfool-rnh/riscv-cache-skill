@@ -1,0 +1,7 @@
+interface:
+  display_name: "RISC-V Cache Lab"
+  short_description: "Run and audit the RISC-V cache experiment workflow"
+  default_prompt: "Use $riscv-cache-lab to check experiment-2 requirements, regenerate RV32I programs, run rtl_bram_opt Vivado/xsim simulations, sweep cache parameters, audit CSV results, and prepare report evidence."
+
+policy:
+  allow_implicit_invocation: true
