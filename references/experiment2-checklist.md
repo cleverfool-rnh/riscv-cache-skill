@@ -111,7 +111,7 @@ python agent_skill/riscv-cache-lab/scripts/run_cache_lab.py program --program-na
 | Locality comparison | `run_cache_lab.py sweep` | Fibonacci, array sequential, array random under `locality_final`. |
 | Waveform evidence | `run_cache_lab.py wave` | I-miss and D-miss bounded wave runs. |
 | Practical optimized comparison | `run_cache_lab.py optimized` | Required config vs 8KB/64B/4-way vs 16KB/64B/4-way. |
-| Parameterized cache RTL generation | `run_cache_lab.py rtl --module-name cache_l1_8k_b64_a4 --l1-block 64 --l1-assoc 4` | Concrete Verilog wrapper under `generated_rtl/`. |
+| Parameterized cache RTL generation | `run_cache_lab.py rtl --module-name cache_l1_8k_b64_a4 --l1-block 64 --l1-assoc 4` | Concrete Verilog wrapper under `build/generated_rtl/`. |
 
 Audit outputs with:
 

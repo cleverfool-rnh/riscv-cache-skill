@@ -24,6 +24,11 @@ python agent_skill/riscv-cache-lab/scripts/run_cache_lab.py evidence
 Use `--dry-run` when Vivado/xsim is not available and you only want to inspect
 the generated commands.
 
+Generated reusable artifacts use project-neutral paths:
+
+- Cache RTL wrappers: `build/generated_rtl/`
+- Custom assembly and `.mem` files: `build/generated_programs/`
+
 ## Automated Scope
 
 - Generates concrete Verilog cache wrapper modules from capacity, block-size,

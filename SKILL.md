@@ -39,8 +39,8 @@ Default conventions:
 - sweep CSV: `build/bram_opt_xc7a200t/sweep/sweep.csv`
 - waveform CSV: `build/bram_opt_xc7a200t/wave/wave.csv`
 - optimized comparison CSV: `build/bram_opt_xc7a200t/optimized/optimized.csv`
-- generated RTL examples: `build/bram_opt_xc7a200t/generated_rtl/`
-- generated custom programs: `build/bram_opt_xc7a200t/generated_programs/`
+- generated RTL examples: `build/generated_rtl/`
+- generated custom programs: `build/generated_programs/`
 - final summary: `build/bram_opt_xc7a200t/summary.md`
 
 ## Workflow
@@ -95,8 +95,8 @@ Use `synth-full` for the required `L1 8KB / 32B / 2-way` final configuration, an
 Before reporting success:
 
 - Verify all required `.S` and `.mem` files exist for the 9 programs.
-- If claiming RTL-generation automation, verify the generated module under `build/bram_opt_xc7a200t/generated_rtl/` matches the requested capacity/block/associativity.
-- If claiming custom program-generation automation, verify the generated `.S/.mem` pair under `build/bram_opt_xc7a200t/generated_programs/`.
+- If claiming RTL-generation automation, verify the generated module under `build/generated_rtl/` matches the requested capacity/block/associativity.
+- If claiming custom program-generation automation, verify the generated `.S/.mem` pair under `build/generated_programs/`.
 - Verify default runs cover 27 rows: 9 programs × no-cache/L1-only/L1+L2.
 - Verify sweep runs include capacity, block size, associativity, block×assoc heatmap, and locality rows.
 - Verify every completed simulation has `done=1`, no timeout, no X-state abort, and consistent `tohost` per program.
